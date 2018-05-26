@@ -12,4 +12,4 @@
 * aruco library installation
 
 ####  Day 4 (25th May)
-* 
+* aruco detection(position and orientation)
