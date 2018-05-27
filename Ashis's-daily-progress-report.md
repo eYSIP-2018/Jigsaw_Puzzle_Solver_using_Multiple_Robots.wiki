@@ -24,9 +24,9 @@
 
 ---
 ## Day 5 (26th May 2018)
-* 
-* 
-
+* Xbee communication using python
+* Xbee python library
+* code for angle between any given point and aruco
 ---
 ## Day 6 (28th May 2018)
 * 
