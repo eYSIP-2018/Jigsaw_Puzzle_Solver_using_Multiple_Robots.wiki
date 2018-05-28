@@ -13,8 +13,8 @@
 
 ---
 ## Day 3 (26th May 2018)
-* 
-* 
+* Got familiar with XBeeDevice library
+* Controlled Firebird V using python script(RemoteXBeeDevice)
 
 ---
 ## Day 4 (28th May 2018)
