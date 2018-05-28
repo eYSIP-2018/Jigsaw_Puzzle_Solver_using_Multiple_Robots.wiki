@@ -12,12 +12,12 @@
 
 ---
 ## Day 3 (26th May 2018)
-* 
-* 
+* Got familiar with XBee Python library.
+* Controlled Firebird V using python script via XBee.
 
 ---
 ## Day 4 (28th May 2018)
-* 
+* Started implementing PID for robot navigation.
 * 
 
 ---
