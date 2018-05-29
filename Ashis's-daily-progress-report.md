@@ -30,7 +30,7 @@
 [code repo](https://github.com/akm703/Internship)
 ---
 ## Day 6 (28th May 2018)
-* 
+* PID implementation(Work in progress )
 * 
 
 ---
