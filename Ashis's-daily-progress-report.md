@@ -35,7 +35,7 @@
 
 ---
 ## Day 7 (29th May 2018)
-* 
+* tuning the gains of PID
 * 
 
 ---
