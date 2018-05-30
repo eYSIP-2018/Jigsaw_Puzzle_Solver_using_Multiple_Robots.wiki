@@ -23,7 +23,11 @@
 
 ---
 ## Day 5 (29th May 2018)
-* 
-* 
+* Performed Scaling (cv2.resize()) & Rotation (cv2.getRotationMatrix2D()) operations on an image using geometric transformations of images in OpenCV.
+* Compared two images using arithmetic operations on images 
+
+---
+## Day 6 (30th May 2018)
+* Performed Template Matching operation in OpenCV
 
 ---
