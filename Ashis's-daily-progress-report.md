@@ -1,4 +1,4 @@
-## Day 1 (22nd May 2018)
+## ## Day 1 (22nd May 2018)
 
 * Installing the required software (XCTU)
 * Read the Software Manual of Firebird V
@@ -39,3 +39,17 @@
 * 
 
 ---
+## Day 8 (30th May 2018)
+* printing the received data on LCD of firebird V
+---
+## Day 9 (31st May 2018)
+* sending data packet to firebird over xbee
+* successfully printed data on LCD
+---
+## Day 10 (1st June 2018)
+* successfully implemented PID on firebird
+* completed the Go-to-Goal controller
+---
+## Day 11 (2nd June 2018)
+* studied different path finding algorithms(A*,Dijkstra's,Lee's)
+* divided the camera frame into grids 
