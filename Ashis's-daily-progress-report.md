@@ -53,3 +53,29 @@
 ## Day 11 (2nd June 2018)
 * studied different path finding algorithms(A*,Dijkstra's,Lee's)
 * divided the camera frame into grids 
+---
+## Day 12 (4th June 2018)
+* A* algorithm testing 
+* 
+---
+## Day 12 (5th June 2018)
+* A* algorithm with automatic map building from given arena image
+* 
+---
+## Day 12 (6th June 2018)
+* progress presentation preparation
+* 
+---
+## Day 12 (8th June 2018)
+* testing voronoi points and dijkstra algorithm
+* 
+---
+## Day 12 (9th June 2018)
+* study of gripper mechanisms available
+* 
+---
+## Day 12 (11th June 2018)
+* 
+* 
+---
+
