@@ -75,6 +75,10 @@
 * 
 ---
 ## Day 12 (11th June 2018)
+* determining the puzzle blocks in a given image of arena
+* 
+---
+## Day 13 (12th June 2018)
 * 
 * 
 ---
