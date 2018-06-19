@@ -72,7 +72,9 @@
 ---
 ## Day 12 (9th June 2018)
 * study of gripper mechanisms available
-* 
+* [gripper1](https://www.thingiverse.com/thing:1015238)
+* [gripper2](https://www.ebay.com/itm/Metal-Aluminum-alloy-Manipulator-robot-gripper-arm-mini-claw-with-Servo-/272589514687)
+[gripper3](https://www.aliexpress.com/item/DIY-Acrylic-robot-arm-robot-claw-arduino-kit-4DOF-toys-Mechanical-grab-Manipulator/32642698995.html?spm=2114.10010108.1000014.1.19b14130DxeuIh&scm=1007.13338.98644.000000000000000&scm_id=1007.13338.98644.000000000000000&scm-url=1007.13338.98644.000000000000000&pvid=2ecdba99-42ab-44fc-9cc5-05eb90a74dfa&_t=pvid:2ecdba99-42ab-44fc-9cc5-05eb90a74dfa,scm-url:1007.13338.98644.000000000000000)
 ---
 ## Day 12 (11th June 2018)
 * determining the puzzle blocks in a given image of arena
@@ -104,6 +106,6 @@
 ---
 ## Day 19 (19th June 2018)
 * template matching for every angle
-* 
+* [imutils](https://docs.scipy.org/doc/numpy/reference/generated/numpy.where.html)
 ---
 
