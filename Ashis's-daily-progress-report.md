@@ -103,7 +103,7 @@
 * 
 ---
 ## Day 19 (19th June 2018)
-* 
+* template matching for every angle
 * 
 ---
 
