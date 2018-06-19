@@ -79,6 +79,30 @@
 * 
 ---
 ## Day 13 (12th June 2018)
+* detected puzzle blocks by their number from the digital image given
+* 
+---
+## Day 14 (13th June 2018)
+* gone through the gripper mechanisms available
+* 
+---
+## Day 15 (14th June 2018)
+* built the first frame for gripper mechanism for testing 
+* 
+---
+## Day 16 (15th June 2018)
+* built the second frame for gripper mechanism
+* 
+---
+## Day 17 (16th June 2018)
+* finalized the frame and gripper
+* 
+---
+## Day 18 (18th June 2018)
+* built the frames for both robots
+* 
+---
+## Day 19 (19th June 2018)
 * 
 * 
 ---
