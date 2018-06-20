@@ -108,4 +108,6 @@
 * template matching for every angle
 * [imutils](https://docs.scipy.org/doc/numpy/reference/generated/numpy.where.html)
 ---
+## Day 20 (20th June 2018)
+* [gripper](https://www.thingiverse.com/thing:18339/files)
 
