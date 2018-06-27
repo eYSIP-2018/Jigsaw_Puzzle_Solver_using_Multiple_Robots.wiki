@@ -110,4 +110,39 @@
 ---
 ## Day 20 (20th June 2018)
 * [gripper](https://www.thingiverse.com/thing:18339/files)
+---
+## Day 21 (21st June 2018)
+* 3d printing of final gripper design
+* preparation for second presentation
+---
+## Day 22 (22nd June 2018)
+* testing obstacle avoidance 
+* 
+---
+## Day 23 (23rd June 2018)
+* absent
+* 
+---
+## Day 24 (25th June 2018)
+* alignment of robot with picking point and dropping point
+* 
+---
+## Day 25 (26th June 2018)
+* alignment(helping resolving issues)
+* 
+---
+## Day 26 (27th June 2018)
+* alignment(helping resolving issues)
+* 3d printing
+* second arm final design on second robot
+---
+## Day 27 (28th June 2018)
+* multi-robot system testing
+* 3d printed final gripper
+* tested the code for armed robot with picking and dropping simulation
+---
+## Day 28 (29th June 2018)
+* 
+* 
+---
 
