@@ -145,4 +145,20 @@
 * 
 * 
 ---
+## Day 29 (30th June 2018)
+* Naval Dockyard visit
+* 
+---
+## Day 30 (2nd July 2018)
+* improvised picking and dropping method
+* 
+---
+## Day 31 (3rd July 2018)
+* improved orientation while picking
+* Debugged the power surge issue of servo driver
+---
+## Day 32 (4th July 2018)
+* Solved issues with multi_robot implementation
+* Improved efficiency with single robot implementation
+---
 
