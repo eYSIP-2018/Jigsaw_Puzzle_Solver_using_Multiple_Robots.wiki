@@ -142,7 +142,7 @@
 * tested the code for armed robot with picking and dropping simulation
 ---
 ## Day 28 (29th June 2018)
-* 
+* tested the whole solution for single robot
 * 
 ---
 ## Day 29 (30th June 2018)
