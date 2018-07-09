@@ -18,8 +18,7 @@
 
 ---
 ## Day 4 (28th May 2018)
-* 
-* 
+* Leave
 
 ---
 ## Day 5 (29th May 2018)
@@ -36,19 +35,19 @@
 
 ---
 ## Day 8 (1st June 2018)
-*
+* Leave
 
 ---
 ## Day 9 (2nd June 2018)
-*
+* Leave
 
 ---
 ## Day 10 (4th June 2018)
-*
+* Leave
 
 ---
 ## Day 11 (5th June 2018)
-*
+* Leave
 
 ---
 ## Day 12 (6th June 2018)
